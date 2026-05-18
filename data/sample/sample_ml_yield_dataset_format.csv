@@ -1,0 +1,4 @@
+city,year,crop,temperature_avg,humidity_avg,rainfall_total,N,pH,organic_carbon,cec,clay,sand,silt,target_yield_kg_per_da
+Konya,2025,Şeker Pancarı,13.2,61.5,320.4,0.12,7.8,1.4,22.5,34.0,38.0,28.0,6500
+Ankara,2025,Buğday,12.1,58.0,390.2,0.10,7.6,1.2,20.8,32.0,40.0,28.0,320
+Adana,2025,Mısır,19.4,66.2,610.5,0.14,7.4,1.6,24.1,36.0,35.0,29.0,1100

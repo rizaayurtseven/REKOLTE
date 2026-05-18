@@ -1,0 +1,25 @@
+{
+  "experiment": "LightGBM / CatBoost advanced model comparison",
+  "evaluation_strategy": "Train <= 2023, Test 2024-2025",
+  "main_metric": "MAE",
+  "baseline_reference": {
+    "ExtraTrees_year_based_MAE_previous": 168.54,
+    "log_target_year_based_MAE": 170.52
+  },
+  "available_models_tested": [
+    "ExtraTrees_Reference",
+    "CatBoost",
+    "LightGBM"
+  ],
+  "best_model": "ExtraTrees_Reference",
+  "best_metrics": {
+    "model": "ExtraTrees_Reference",
+    "evaluation": "year_based_2024_2025",
+    "train_rows": 1676,
+    "test_rows": 339,
+    "test_MAE": 168.5363168984408,
+    "test_RMSE": 457.121697444039,
+    "test_R2": 0.9572553085222285
+  },
+  "note": "Bu deneyde LightGBM ve CatBoost kuruluysa denenir. Final model seçimi zaman bazlı test MAE değerine göre yapılmalıdır."
+}

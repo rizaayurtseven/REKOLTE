@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+archive/
+soilgrids_raw_json/
+openmeteo_errors*.csv

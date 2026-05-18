@@ -1,0 +1,41 @@
+{
+  "best_model": "ExtraTrees",
+  "selection_metric": "cv_MAE_mean",
+  "reason": "Model seçimi MAE öncelikli yapılmıştır. RMSE ve R2 yalnızca destekleyici metrik olarak raporlanmıştır.",
+  "data_file": "C:\\Users\\HP1\\OneDrive\\Desktop\\REKOLTE\\data\\processed\\ml_yield_dataset_v1.csv",
+  "row_count": 2018,
+  "city_count": 19,
+  "crop_count": 11,
+  "year_min": 2014,
+  "year_max": 2025,
+  "categorical_features": [
+    "city",
+    "crop"
+  ],
+  "numeric_features": [
+    "year",
+    "temperature_avg",
+    "humidity_avg",
+    "rainfall_total",
+    "N",
+    "pH",
+    "organic_carbon",
+    "cec",
+    "clay",
+    "sand",
+    "silt"
+  ],
+  "target": "target_yield_kg_per_da",
+  "best_metrics": {
+    "model": "ExtraTrees",
+    "test_MAE": 119.96803960396039,
+    "test_RMSE": 335.375011513711,
+    "test_R2": 0.9749987085663699,
+    "cv_MAE_mean": 136.54315624892516,
+    "cv_MAE_std": 18.746020585598387,
+    "cv_RMSE_mean": 388.3757992847258,
+    "cv_RMSE_std": 67.32957515598174,
+    "cv_R2_mean": 0.9656759897580457,
+    "cv_R2_std": 0.010160526715117883
+  }
+}

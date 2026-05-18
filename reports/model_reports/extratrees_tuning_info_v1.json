@@ -1,0 +1,30 @@
+{
+  "experiment": "ExtraTrees RandomizedSearchCV hyperparameter tuning",
+  "data_file": "C:\\Users\\HP1\\OneDrive\\Desktop\\REKOLTE\\data\\processed\\ml_yield_dataset_no_zero_yield_v1.csv",
+  "train_strategy": "Train years <= 2023",
+  "test_strategy": "Test years 2024-2025",
+  "n_iter": 40,
+  "cv": 5,
+  "scoring": "neg_mean_absolute_error",
+  "main_metric": "MAE",
+  "best_cv_MAE": 263.8053855461398,
+  "best_params": {
+    "model__n_estimators": 1200,
+    "model__min_samples_split": 3,
+    "model__min_samples_leaf": 2,
+    "model__max_features": 0.6,
+    "model__max_depth": 24,
+    "model__bootstrap": true
+  },
+  "year_test_metrics": {
+    "year_test_MAE": 177.95118153174295,
+    "year_test_RMSE": 442.37648448230533,
+    "year_test_R2": 0.9599684338432678
+  },
+  "baseline_reference": {
+    "untuned_extratrees_year_test_MAE": 168.54,
+    "untuned_extratrees_year_test_RMSE": 457.12,
+    "untuned_extratrees_year_test_R2": 0.957
+  },
+  "decision_note": "Final model seçimi yıl bazlı test MAE değerine göre yapılmalıdır. Eğer tuned model yıl bazlı test MAE değerini düşürürse final model olarak değerlendirilebilir; aksi halde mevcut ExtraTrees final model korunmalıdır."
+}

@@ -1,0 +1,13 @@
+{
+  "best_params": {
+    "model__n_estimators": 1200,
+    "model__min_samples_split": 3,
+    "model__min_samples_leaf": 2,
+    "model__max_features": 0.6,
+    "model__max_depth": 24,
+    "model__bootstrap": true
+  },
+  "best_cv_MAE": 263.8053855461398,
+  "optimization_metric": "MAE",
+  "scoring": "neg_mean_absolute_error"
+}

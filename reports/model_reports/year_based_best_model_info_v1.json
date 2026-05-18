@@ -1,0 +1,47 @@
+{
+  "best_model": "ExtraTrees",
+  "selection_metric": "test_MAE",
+  "evaluation_strategy": "Train years <= 2023, test years 2024-2025",
+  "reason": "Bu değerlendirme rastgele train/test yerine gelecekteki yılları test ederek modelin zaman genellemesini ölçer. Model seçimi MAE önceliklidir.",
+  "data_file": "C:\\Users\\HP1\\OneDrive\\Desktop\\REKOLTE\\data\\processed\\ml_yield_dataset_no_zero_yield_v1.csv",
+  "train_year_max": 2023,
+  "test_years": [
+    2024,
+    2025
+  ],
+  "train_rows": 1676,
+  "test_rows": 339,
+  "city_count_train": 19,
+  "city_count_test": 19,
+  "crop_count_train": 11,
+  "crop_count_test": 11,
+  "features": {
+    "categorical": [
+      "city",
+      "crop"
+    ],
+    "numeric": [
+      "year",
+      "temperature_avg",
+      "humidity_avg",
+      "rainfall_total",
+      "N",
+      "pH",
+      "organic_carbon",
+      "cec",
+      "clay",
+      "sand",
+      "silt"
+    ]
+  },
+  "target": "target_yield_kg_per_da",
+  "best_metrics": {
+    "model": "ExtraTrees",
+    "test_years": "2024,2025",
+    "train_rows": 1676,
+    "test_rows": 339,
+    "test_MAE": 168.5363168984408,
+    "test_RMSE": 457.121697444039,
+    "test_R2": 0.9572553085222285
+  }
+}

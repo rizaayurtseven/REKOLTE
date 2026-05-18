@@ -1,0 +1,55 @@
+{
+  "experiment": "log1p target transformation",
+  "target_original": "target_yield_kg_per_da",
+  "target_training": "log1p(target_yield_kg_per_da)",
+  "prediction_back_transform": "expm1(prediction)",
+  "main_metric": "MAE",
+  "random_split_results": [
+    {
+      "evaluation": "random_80_20",
+      "model": "ExtraTrees_LogTarget",
+      "train_rows": 1612,
+      "test_rows": 403,
+      "test_MAE": 113.77065804554529,
+      "test_RMSE": 328.82797069946633,
+      "test_R2": 0.9759740841273705
+    },
+    {
+      "evaluation": "random_80_20",
+      "model": "RandomForest_LogTarget",
+      "train_rows": 1612,
+      "test_rows": 403,
+      "test_MAE": 128.26893057436726,
+      "test_RMSE": 354.4485956090169,
+      "test_R2": 0.9720842714072632
+    }
+  ],
+  "year_based_results": [
+    {
+      "evaluation": "year_based_2024_2025",
+      "model": "ExtraTrees_LogTarget",
+      "train_rows": 1676,
+      "test_rows": 339,
+      "test_years": "2024,2025",
+      "test_MAE": 170.51963117025633,
+      "test_RMSE": 474.002495067969,
+      "test_R2": 0.9540400263732913
+    },
+    {
+      "evaluation": "year_based_2024_2025",
+      "model": "RandomForest_LogTarget",
+      "train_rows": 1676,
+      "test_rows": 339,
+      "test_years": "2024,2025",
+      "test_MAE": 173.34470748680323,
+      "test_RMSE": 475.66422270751303,
+      "test_R2": 0.9537172144429679
+    }
+  ],
+  "selected_model": "ExtraTrees_LogTarget",
+  "selection_reason": "Yıl bazlı 2024-2025 test MAE değeri daha gerçekçi değerlendirme olarak kabul edilmiştir. Bu nedenle yıl bazlı en iyi log-target model kaydedilmiştir.",
+  "baseline_reference": {
+    "non_log_random_best_MAE_approx": 119.58,
+    "non_log_year_based_best_MAE_approx": 168.54
+  }
+}

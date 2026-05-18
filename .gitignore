@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.env
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp
+*.log
+tmp/
+temp/
+archive/tmp/
+catboost_info/
+
+# Real datasets - do not publish
+data/raw/
+data/interim/
+data/processed/*.csv
+data/processed/*.xlsx
+data/processed/*.xls
+data/processed/*.parquet
+data/processed/*.json
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# Model files - do not publish trained models
+models/*.joblib
+models/*.pkl
+models/*.pickle
+models/*.json
+models/other_models/
+
+# Keep model folder structure
+!models/.gitkeep
+!models/other_models/.gitkeep
+
+# Reports with tabular outputs / predictions
+reports/*.csv
+reports/*.xlsx
+reports/tables/*.csv
+reports/tables/*.xlsx
+reports/model_reports/*.csv
+reports/model_reports/*.xlsx
+
+# Keep figures and paper outputs
+!reports/figures/
+!reports/figures/*.png
+!reports/figures/*.jpg
+!reports/figures/*.jpeg
+!reports/paper/
+!reports/paper/*.docx
+!reports/paper/*.pdf
+
+# Raw API dumps / error outputs
+soilgrids_raw_json/
+openmeteo_errors*.csv
+openmeteo_fill_report*.csv
